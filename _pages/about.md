@@ -53,33 +53,32 @@ My work is organized around three key areas:
 
 <div class="home-research" markdown="1">
 
-My research focuses on building **interpretable, certifiable, and verifiable** machine learning and AI systems.
-A central goal is to make these systems efficient, trustworthy, and human-centered, particularly for high-stakes decision-making (e.g., healthcare) and scientific discovery.
-To achieve this, I develop efficient and scalable algorithms for challenging nonconvex and combinatorial problems at the intersection of **continuous and discrete optimization**.
+I build AI systems that are **interpretable, certifiable, and verifiable**.
+My group develops the optimization, statistical, and formal foundations that turn these properties into guarantees — for high-stakes decisions such as healthcare, for large-scale discrete optimization, and for scientific and mathematical discovery.
+
+**Interpretable models. Certifiable solvers. Verifiable discovery.**
+{: .home-research-leadin }
 
 <div class="home-research-directions" markdown="1">
 
-More recently, I have been interested in
-{: .home-research-leadin }
+1. **Interpretable Models for High-Stakes Decisions.** We build sparse models that compete with black boxes and fit on an index card, and we certify what all near-optimal models (the Rashomon set) agree on.
 
-1. creating **highly accurate models** that are simple enough to fit on an index card;
+2. **Certifiable Optimization at Scale.** We design GPU-accelerated first-order methods for branch-and-bound, so discrete and constrained problems can be solved to certified optimality at scale.
 
-2. designing **GPU-based optimization methods** that can solve practical combinatorial problems in seconds;
-
-3. building **interactive Rashomon systems** that facilitate seamless collaboration between domain experts and AI.
+3. **Verifiable AI for Science and Mathematics.** We build AI systems for scientific and algorithmic discovery whose outputs carry optimization certificates, so the result can be checked rather than blindly accepted.
 
 </div>
 
 <div class="home-research-questions" markdown="1">
 
-Some questions I would like to explore include:
+Open questions
 {: .home-research-leadin }
 
-1. How can we create interpretable models that incorporate, respect, and discover **domain knowledge**?
+1. When many interpretable models are equally good, what can we **certify** about their predictions — and about the decisions that follow?
 
-2. How can we reduce **human–AI interaction bottlenecks**?
+2. Can GPU-accelerated methods make branch-and-bound **certify optimality** at a scale where exact solvers give up?
 
-3. How can we derive **predictive and statistical guarantees** from complex AI systems?
+3. When AI proposes a scientific model or solver component, can we **certify that it is correct** — not just that it fits or runs fast?
 
 </div>
 </div>
